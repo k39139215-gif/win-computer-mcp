@@ -1,6 +1,7 @@
 # 🪟 Windows Computer Use & Browser FastMCP Server
 
 [![FastMCP](https://img.shields.io/badge/MCP-FastMCP_Python-6366F1?logo=anthropic&logoColor=white)](https://modelcontextprotocol.io/)
+[![k39139215-gif/win-computer-mcp MCP server](https://glama.ai/mcp/servers/k39139215-gif/win-computer-mcp/badges/score.svg)](https://glama.ai/mcp/servers/k39139215-gif/win-computer-mcp)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://python.org)
 [![Playwright](https://img.shields.io/badge/Playwright-Browser_Automation-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
 [![PyWinAuto](https://img.shields.io/badge/Windows-DWM_API_Capture-0078D7?logo=windows&logoColor=white)](https://microsoft.com)
